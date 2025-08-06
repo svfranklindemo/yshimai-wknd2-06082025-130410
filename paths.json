@@ -1,16 +1,16 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json",
-    "/content/wknd-universal.resource/language-masters/en/query-index.json:/en/query-index.json"
+    "/content/yshimai-Projects/language-masters/en:/",
+    "/content/yshimai-Projects/language-masters/en/:/",
+    "/content/yshimai-Projects/language-masters/en/:/en/",
+    "/content/yshimai-Projects/configuration:/.helix/config.json",
+    "/content/yshimai-Projects/metadata:/metadata.json",
+    "/content/yshimai-Projects/redirects:/redirects.json",
+    "/content/yshimai-Projects/placeholders:/placeholders.json",
+    "/content/yshimai-Projects.resource/language-masters/en/query-index.json:/en/query-index.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/yshimai-Projects/",
+    "/content/dam/yshimai-Projects/"
   ]
 }
